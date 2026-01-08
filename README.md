@@ -85,6 +85,14 @@ tsironi93@github:~$ echo "Not afraid to :q!"
 
 ---
 
+
+<div align="center">
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=itsiros&theme=ocean_dark" height="350"
+    alt="repo-language graph" />
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=itsiros&theme=ocean_dark" height="350"
+    alt="commit-language graph" />
+</div>
+
 ## 🧭 Philosophy
 
 > *"Learn by building. Break things, fix things, understand things."*  
